@@ -46,7 +46,10 @@ with it.
 
 ## Component tokens
 
-The Component collection starts empty. Naming and when to add one: `token_conventions`
+The Component collection comes with one set: `control/base/…`, 16 colour tokens for the
+unchecked and checked states (background, border, ink) of the starter's example Checkbox, on
+the ❖  Checkbox page. Radio and switch can share it (`token_conventions` § Component names).
+Naming and when to add one: `token_conventions`
 § Component names and § Adding a token.
 
 **Components bind `background/structure/*`, never `background/surface/*`.** Surface is the page
@@ -125,6 +128,17 @@ Each rule, and the question it raises for every new component.
   that stops partway round the curve.
 - **Icon and label rows centre on the cross axis.**
 - **Interactive targets are at least 24×24** (`docs/design/accessibility.md`).
+
+## About the designer
+
+- **Role:** Product designer with some design system experience. Explain kit terms lightly;
+  skip the basics.
+- **Platforms:** Web (desktop and mobile browsers). This is every CRD's platform list unless a
+  CRD says otherwise.
+- **First component:** Text input. The Checkbox on the ❖  Checkbox page is the starter's
+  worked example, not the designer's work.
+- **Interview style:** Direct and brisk. Short questions, clear recommendations, plain pushback.
+  Still ask for a one-line reason whenever a recommendation isn't taken.
 
 ---
 
